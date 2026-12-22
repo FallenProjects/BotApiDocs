@@ -1,0 +1,10 @@
+{
+  // Sync Telegram Bot API spec into SQLite every 6 hours (UTC)
+  "schedules": {
+    "sync-api-docs": {
+      "task": "syncDocs",
+      "cron": "0 */6 * * *"
+    }
+  },
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json"
+}
